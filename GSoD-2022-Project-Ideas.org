@@ -1,0 +1,10 @@
+Ideas for GSoD 2022 projects may be informally proposed and discussed by [[https://github.com/rstats-gsod/gsod2022/][creating an issue]] on this repo.
+
+To formally propose a project idea
+ - Look at the [[https://developers.google.com/season-of-docs/docs/project-ideas][Example Project Ideas]] to see what is required.
+ - Use the [[Project-Idea-Template][Project Idea Template]] to create a new wiki page, fill in the required information and add a link to the table below. It is okay to leave some parts as "TBD" during the exploration phase.
+
+| Project Idea                | Volunteers                | Tools Required?     |
+|-----------------------------+---------------------------+---------------------|
+| [[Project-Idea-Template][Project Idea Template]]   |             |               |
+|               |            |       |
