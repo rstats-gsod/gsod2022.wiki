@@ -25,12 +25,12 @@ In short, one or more selected technical writers will get paid to work on an R-r
  - R community members/interested technical writers comment on issues.
  - Technical writers submit a [[https://developers.google.com/season-of-docs/docs/tech-writer-statement][statement of interest]] in a proposal to the R GSoD admins (see emails at the top of this page).
  
-*** Application phase (March)
+*** Application phase (March - mid-April)
 
  - The admins will oversee the selection of the most promising project idea (if more than one idea is proposed) and assist with creating a full proposal and budget to submit to Google.
  - Technical writers may still submit a statement of interest during this time and are encouraged to help prepare the proposal.
 
-*** Project phase
+*** Project phase (mid-May - mid-November)
 
  - If the application is successful one or more technical writers are selected based on the statements of interest.
  - The technical writer(s) work during the season on a freelance basis, paid by project milestones.
