@@ -44,14 +44,15 @@ See: [[https://github.com/rstats-gsod/gsod2022/issues][issues]]
 ** Status and Timeline
 Selected events from the [[https://developers.google.com/season-of-docs/docs/timeline][official timeline]]
 
-| When            | What                                                                    |
-|-----------------+-------------------------------------------------------------------------|
-|  Feb 3          | Season of Docs program announced |
-|                 | ** Exploration phase ** |
-|  Feb 23          | Organizations can begin submitting applications to Google               |
-|                 | ** Application phase ** |
-|  Mar 25         | Organization application deadline                                       |
-|   Apr 14        | Accepted organizations announced, technical writer selection begins             |
-|   May 16        | Technical writer hiring deadline, doc development begins                                        |          | ** Project phase ** |
-|          | Organization administrators begin to submit monthly evaluations         |
+| When            | What                                                                      |
+|-----------------+---------------------------------------------------------------------------|
+|  Feb 3          | Season of Docs program announced                                          |
+|                 | ** Exploration phase **                                                   |
+|  Feb 23         | Organizations can begin submitting applications to Google                 |
+|                 | ** Application phase **                                                   |
+|  Mar 25         | Organization application deadline                                         |
+|   Apr 14        | Accepted organizations announced, technical writer selection begins       |
+|   May 16        | Technical writer hiring deadline, doc development begins                  |   
+|          | ** Project phase **                                                              |
+|          | Organization administrators begin to submit monthly evaluations                  |
 |          | Organization administrators submit their case study and final project evaluation |
