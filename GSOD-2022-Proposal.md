@@ -16,27 +16,42 @@ R is used by millions worldwide across academia, industry, government, and the n
 
 ### Your project’s problem
 
-The [R Development Guide](https://contributor.r-project.org/rdevguide/) is a guide to help onboard new contributors to the R project. The first draft of this guide was written in early 2021 as a project funded by the R Foundation. Since then it has been presented in various international forums including the [useR! 2021](https://www.youtube.com/watch?v=2B7H8WJOX40) conference, the [LatinR 2021](https://www.youtube.com/watch?v=VzPia_PAxvw) conference, the [R Podcast](https://r-podcast.org/034-collaborative-campfires/), and several meetings of the [R Contribution Working Group](https://contributor.r-project.org/working-group). At present, we are working on building community around the R Development Guide as a part of the [Digital Infrastructure Incubator](https://incubator.codeforscience.org/cohort) at the [Code for Science & Society](https://codeforscience.org/). As a part of this incubator, we are organizing [Collaboration Campfires](https://contributor.r-project.org/events/collaboration-campfires), which are informal online events for discussing and learning “how to contribute to the R project”, intended to open pathways for members of groups that are currently underrepresented in the R project. The topics for these events include: exploring R’s bug-tracking process, how to help review R bug reports, explore R’s process for localization (translation), and how to contribute to a translation team. The R Dev Guide is the main reference document for running these Collaboration Campfires. 
+The [R Development Guide](https://contributor.r-project.org/rdevguide/) (also called as R Dev Guide) is a guide to help onboard new contributors to the R project. The first draft of this guide was written in early 2021 as a project funded by the R Foundation. Since then it has been presented in various international forums including the [useR! 2021](https://www.youtube.com/watch?v=2B7H8WJOX40) conference, the [LatinR 2021](https://www.youtube.com/watch?v=VzPia_PAxvw) conference, the [R Podcast](https://r-podcast.org/034-collaborative-campfires/), and several meetings of the [R Contribution Working Group](https://contributor.r-project.org/working-group). At present, we are working on building community around the R Development Guide as a part of the [Digital Infrastructure Incubator](https://incubator.codeforscience.org/cohort) at the [Code for Science & Society](https://codeforscience.org/). As a part of this incubator, we are organizing [Collaboration Campfires](https://contributor.r-project.org/events/collaboration-campfires), which are informal online events for discussing and learning “how to contribute to the R project”, intended to open pathways for members of groups that are currently underrepresented in the R project. The topics for these events include: exploring R’s bug-tracking process, how to help review R bug reports, explore R’s process for localization (translation), and how to contribute to a translation team. The R Dev Guide is the main reference document for running these Collaboration Campfires. 
 
 All the initiatives, conference talks, and working group discussions, shared above, have generated and continue to generate a lot of feedback on the first draft of the R Dev Guide. We are now at a stage where we would want to incorporate the feedback received, and expand and reorganize the R Dev Guide. 
 
 ### Your project’s scope
 
-Objectives for this project include:
+The key objectives/deliverables of this project include:
 
+- Including planned chapters on translations, testing for base R, git workflow for proposed patches, novice-friendly instructions on installing R from source.
+- Expanding the existing chapters with simple & beginner-friendly examples and reviewing the guide.
+- The other aspects and issues (details below) will be worked on once the key deliverables are successful and further time remains available.
+
+The tasks of this project are split into the following categories:
+
+##### Chapters to be added
 - Adding a chapter on translations ([add translations chapter r-devel/rdevguide#34](https://github.com/r-devel/rdevguide/issues/34)).
 - Including more information (or adding a new chapter) on tests for base R ([More details needed about writing tests r-devel/rdevguide#28](https://github.com/r-devel/rdevguide/issues/28)).
+
+##### General development workflow
 - Describing a git workflow for testing proposed patches ([Describe GitHub workflow: create a patch from pull request to r-devel/r-svn r-devel/rdevguide#23](https://github.com/r-devel/rdevguide/issues/23)).
 - Adding novice-friendly instructions on installing R from source ([add instructions on installing R-devel from source r-devel/rdevguide#33](https://github.com/r-devel/rdevguide/issues/33))- as a companion to the [official documentation](https://cran.r-project.org/doc/manuals/r-release/R-admin.html).
+
+##### Case studies
 - Including more examples in the existing chapters to serve as a reference for new/future contributors.
-- Reviewing the R Dev Guide – to improve its readability and structure.
-- Incorporating the feedback received from the Collaboration Campfires into the R Dev Guide.
-- Adding schematic diagram(s) to the R Dev Guide to help understand the workflow of the R Development process as a whole and also for its intermediary steps.
+- Including a case study chapter in the R Dev Guide that briefly explains the R development process.
+
+##### Structural issues
 - Including a cover page, an introduction page, an acknowledgments page in the R Dev Guide (including getting the guide listed on the [bookdown.org](https://bookdown.org/) home page).
 - Including a contributor’s page/bot/table for the repo/guide.
 - Creating a license and minting a DOI for the guide &/or repo. Publishing it on Zenodo.
-- Including a case study chapter in the R Dev Guide that briefly explains the R development process.
+- Reviewing the R Development Guide – to improve its readability and structure.
 - Identifying and improving sections of the R Dev Guide and the corresponding repository as they arise in the process.
+
+##### General improvements
+- Incorporating the feedback received from the Collaboration Campfires into the R Dev Guide.
+- Adding schematic diagram(s) to the R Dev Guide to help understand the workflow of the R Development process as a whole and also for its intermediary steps.
 
 We have two experienced technical writing candidates for this project. We propose to hire one writer to focus issues related to the general development work flow (e.g. installing from source, testing patches) and one to focus on case studies, translations and structural issues. We plan to hire each writer to work for 180 hours over 6 months and also hire a project manager with experience of R contribution, to work 4-6hrs/month to direct the work and ensure the pieces fit together.
 
