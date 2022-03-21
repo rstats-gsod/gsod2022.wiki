@@ -22,11 +22,12 @@ All the initiatives, conference talks, and working group discussions, shared abo
 
 ### Your project’s scope
 
-The key objectives/deliverables of this project include:
+The key objectives/deliverables of this project are:
 
-- Including planned chapters on translations, testing for base R, git workflow for proposed patches, novice-friendly instructions on installing R from source.
+- Adding new chapters/sections on translations, contributing tests for base R, using a git workflow for proposed patches, and novice-friendly instructions on installing R from source.
 - Expanding the existing chapters with simple & beginner-friendly examples and reviewing the guide.
-- The other aspects and issues (details below) will be worked on once the key deliverables are successful and further time remains available.
+
+Other aspects and issues (detailed below) will be worked on once the key deliverables are met, if further time remains available.
 
 The tasks of this project are split into the following categories:
 
@@ -43,26 +44,31 @@ The tasks of this project are split into the following categories:
 - Including a case study chapter in the R Dev Guide that briefly explains the R development process.
 
 ##### Structural issues
-- Including a cover page, an introduction page, an acknowledgments page in the R Dev Guide (including getting the guide listed on the [bookdown.org](https://bookdown.org/) home page).
+- Including a cover page, an introduction page, an acknowledgments page in the R Dev Guide (meeting requirements to get the guide listed on the [bookdown.org](https://bookdown.org/) home page).
 - Including a contributor’s page/bot/table for the repo/guide.
 - Creating a license and minting a DOI for the guide &/or repo. Publishing it on Zenodo.
-- Reviewing the R Development Guide – to improve its readability and structure.
+- Reviewing the R Dev Guide – to improve its readability and structure.
 - Identifying and improving sections of the R Dev Guide and the corresponding repository as they arise in the process.
 
 ##### General improvements
 - Incorporating the feedback received from the Collaboration Campfires into the R Dev Guide.
 - Adding schematic diagram(s) to the R Dev Guide to help understand the workflow of the R Development process as a whole and also for its intermediary steps.
 
-We have two experienced technical writing candidates for this project. We propose to hire one writer to focus issues related to the general development work flow (e.g. installing from source, testing patches) and one to focus on case studies, translations and structural issues. We plan to hire each writer to work for 180 hours over 6 months and also hire a project manager with experience of R contribution, to work 4-6hrs/month to direct the work and ensure the pieces fit together.
+We have two experienced technical writing candidates for this project. We propose to hire one writer to focus on issues related to the general development work flow (e.g. installing from source, testing patches) and one to focus on case studies, translations and structural issues. We plan to hire each writer to work for 180 hours over 6 months and also to hire a project manager to work 4-6hrs/month to direct the work and ensure the pieces fit together.
 
-The project will benefit from the mentoring and advice of a steering committee with experience in R contribution or R development:
+The project will benefit from the mentoring and advice of a steering committee with expertise in R contribution, R development and technical writing:
  - [Heather Turner (@hturner)](https://github.com/hturner): chair of the R Contribution Working Group and co-lead of the Digital Infrastructure Incubator project running the Collaboration Campfires.
+ - [Carol Willing](): Python core developer.
+ - [Bettina Grün](): R Foundation member, JSS Editor-in-Chief.
+ - [Mine Çetinkaya-Rundel](): Duke University, RStudio.
+ - [Ben Ubah](): GSoD 2021 technical writer, GSoC mentor.
 
 # How would we measure success?
 
 The project will be successful if the R Development Guide includes the additional material and structural updates stated above. An upgraded version of the R Dev Guide should increase its readability and usability, so we hope to attract a wider readership.
 Therefore, we will consider the project a success if:
 
+* The key deliverables are met: the planned chapters are added and the existing chapters are improved with examples and general editing.
 * At least 75% of the open issues on the R Dev Guide GitHub repository are closed or at least become work-in-progress.
 * Monthly visitor counts for existing chapters increase by at least 10%.
 * Monthly visitor counts for new chapters are commensurate with chapters at a similar technical level.
@@ -76,12 +82,13 @@ _How long do you estimate this work will take? Are you able to breakdown the tec
 ## Project Budget
 
 | Budget item     | Amount     | Running Total | Notes/justifications  |
-|-----------------+------------+---------------+-----------------------|
+|-----------------|------------|---------------|-----------------------|
 | Technical writer 1: general development workflow |  4500  |  4500  | Experienced technical writer from lower-middle-income country    |
 | Technical writer 2: case studies and structural issues |  4500  |  9000  | Experienced technical writer from lower-middle-income country |   
 | Project manager: direct and review updates to the documentation| 3000 | 12000 |  Experienced technical writer/contributor from high-income country    |
 | Volunteer stipends | 500 | 12500 | Only 1 volunteer stipend required |
-| Admin | 1690 | 13250| 3% payment processing fees on incoming and outgoing payments |
+| Donation in lieu of stipend | 500 | 13000 | Donation to R-Ladies or Minorities in R in lieu of volunteer stipend |
+| Admin | 780 | 13780| 3% payment processing fees on incoming and outgoing payments |
 
 # Additional information
 
