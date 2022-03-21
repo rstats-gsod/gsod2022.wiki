@@ -59,7 +59,7 @@ We have two experienced technical writing candidates for this project. We propos
 The project will benefit from the mentoring and advice of a steering committee with expertise in R contribution, R development and technical writing:
  - [Heather Turner (@hturner)](https://github.com/hturner): chair of the R Contribution Working Group and co-lead of the Digital Infrastructure Incubator project running the Collaboration Campfires.
  - [Carol Willing](): Python core developer.
- - [Bettina Grün](): R Foundation member, JSS Editor-in-Chief.
+ - [Bettina Grün (@bettinagruen)](https://github.com/bettinagruen): member of the R Foundation, JSS Editor-in-Chief and former editorial board member of the R Journal, can provide feedback on comprehensibility and readability as well as help with copy-editing.
  - [Mine Çetinkaya-Rundel](): Duke University, RStudio.
  - [Ben Ubah](): GSoD 2021 technical writer, GSoC mentor.
 
