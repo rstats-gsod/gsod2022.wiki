@@ -1,3 +1,3 @@
-Ideas for GSoD 2022 projects should proposed and discussed by [[https://github.com/rstats-gsod/gsod2022/][creating an issue]] on this repo.
+Ideas for GSoD 2022 projects should be proposed and discussed in the [[https://github.com/rstats-gsod/gsod2022/issues][issues]] on this repo.
 
 Look at the [[https://developers.google.com/season-of-docs/docs/project-ideas][Example Project Ideas]] to see what is required.
