@@ -62,7 +62,7 @@ The project will benefit from the mentoring and advice of a steering committee w
  - [Heather Turner (@hturner)](https://github.com/hturner): chair of the R Contribution Working Group and co-lead of the Digital Infrastructure Incubator project running the Collaboration Campfires.
  - [Carol Willing (@willingc)](https://github.com/willingc): Python core developer; Project Jupyter core developer and Steering Council; Journal of Open Source Education editorial board.
  - [Bettina Grün (@bettinagruen)](https://github.com/bettinagruen): member of the R Foundation, JSS Editor-in-Chief and former editorial board member of the R Journal, can provide feedback on comprehensibility and readability as well as help with copy-editing.
- - [Toby Dylan Hocking](https://github.com/tdhock): R Project admin/mentor for Google Summer of Code, R contributor, Assistant Professor at Northern Arizona University.
+ - [Toby Dylan Hocking @tdhock](https://github.com/tdhock): R Project admin/mentor for Google Summer of Code, R contributor, Assistant Professor at Northern Arizona University. 
  - [Mine Çetinkaya-Rundel](): Duke University, RStudio.
  - [Ben Ubah](): GSoD 2021 technical writer, GSoC mentor.
 
