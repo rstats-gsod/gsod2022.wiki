@@ -91,9 +91,9 @@ _How long do you estimate this work will take? Are you able to breakdown the tec
 | Technical writer 1: general development workflow |  4500  |  4500  | Experienced technical writer from lower-middle-income country    |
 | Technical writer 2: case studies and structural issues |  4500  |  9000  | Experienced technical writer from lower-middle-income country |   
 | Project manager: direct and review updates to the documentation| 3000 | 12000 |  Experienced technical writer/contributor from high-income country    |
-| Volunteer stipends | 500 | 12500 | Only 1 volunteer stipend required |
-| Donations in lieu of stipend | 1000 | 13500 | Donations to R-Ladies and Minorities in R in lieu of volunteer stipends |
-| Admin | 810 | 14310| 3% payment processing fees on incoming and outgoing payments |
+| Volunteer stipends | 1000 | 13000 | Only 2 volunteer stipends required |
+| Donations in lieu of stipend | 1000 | 14000 | Donations to R-Ladies and Minorities in R in lieu of volunteer stipends |
+| Admin | 840 | 14840| 3% payment processing fees on incoming and outgoing payments |
 
 # Additional information
 
