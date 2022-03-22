@@ -57,11 +57,16 @@ The tasks of this project are split into the following categories:
 We have two experienced technical writing candidates for this project. We propose to hire one writer to focus on issues related to the general development work flow (e.g. installing from source, testing patches) and one to focus on case studies, translations and structural issues. We plan to hire each writer to work for 180 hours over 6 months and also to hire a project manager to work 4-6hrs/month to direct the work and ensure the pieces fit together.
 
 The project will benefit from the mentoring and advice of a steering committee with expertise in R contribution, R development and technical writing:
+ - [Michael Lawrence](): R core developer; co-mentor of R Foundation project that created the first version of the R Dev Guide.
+ - [Thomas Lumley](): R core developer.
  - [Heather Turner (@hturner)](https://github.com/hturner): chair of the R Contribution Working Group and co-lead of the Digital Infrastructure Incubator project running the Collaboration Campfires.
  - [Carol Willing (@willingc)](https://github.com/willingc): Python core developer; Project Jupyter core developer and Steering Council; Journal of Open Source Education editorial board.
  - [Bettina Grün (@bettinagruen)](https://github.com/bettinagruen): member of the R Foundation, JSS Editor-in-Chief and former editorial board member of the R Journal, can provide feedback on comprehensibility and readability as well as help with copy-editing.
+ - [Toby Dylan Hocking](): R Project admin for Google Summer of Code, R contributor.
  - [Mine Çetinkaya-Rundel](): Duke University, RStudio.
  - [Ben Ubah](): GSoD 2021 technical writer, GSoC mentor.
+
+Most of the committee are able to offer their time without requiring a volunteer stipend.
 
 # How would we measure success?
 
@@ -87,8 +92,8 @@ _How long do you estimate this work will take? Are you able to breakdown the tec
 | Technical writer 2: case studies and structural issues |  4500  |  9000  | Experienced technical writer from lower-middle-income country |   
 | Project manager: direct and review updates to the documentation| 3000 | 12000 |  Experienced technical writer/contributor from high-income country    |
 | Volunteer stipends | 500 | 12500 | Only 1 volunteer stipend required |
-| Donation in lieu of stipend | 500 | 13000 | Donation to R-Ladies or Minorities in R in lieu of volunteer stipend |
-| Admin | 780 | 13780| 3% payment processing fees on incoming and outgoing payments |
+| Donations in lieu of stipend | 1000 | 13500 | Donations to R-Ladies and Minorities in R in lieu of volunteer stipends |
+| Admin | 810 | 14310| 3% payment processing fees on incoming and outgoing payments |
 
 # Additional information
 
