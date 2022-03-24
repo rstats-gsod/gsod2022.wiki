@@ -86,7 +86,7 @@ The project itself will take approximately six months to complete. After the two
 
 |Dates	| Action Items  |
 |-------|---------------|
-|April 14, 2022	- April 30, 2022|Orientation, setting up the machines with essential software, planning a schedule for regular meetings|
+|April 14, 2022	- April 30, 2022|Orientation, setting up the machines with essential software, planning a schedule for regular progress sync meetings|
 |May 1, 2022 - May 31, 2022| Including case studies and addressing the structural issues of the guide|
 |June 1, 2022 - June 30, 2022| Complete the case studies and include additional chapters to the guide. June 15, 2022 - June 22, 2022 (at 18:00 UTC) is the first monthly evaluation period. The organization administrators will report the project status via monthly evaluations|
 |July 1, 2022 - July 31, 2022| Complete writing the additional chapters and start the general development workflow. July 15, 2022 - July 22, 2022 (at 18:00 UTC) is the second monthly evaluation period |
