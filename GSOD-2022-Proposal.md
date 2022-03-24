@@ -82,7 +82,19 @@ Therefore, we will consider the project a success if:
 
 ## Timeline
 
-_How long do you estimate this work will take? Are you able to breakdown the tech writer tasks by month/week?_
+The project itself will take approximately six months to complete. After the two technical writers are hired, we'll spend a couple of weeks on their orientation and then start focusing on creating the documentation.
+
+|Dates	| Action Items  |
+|-------|---------------|
+|April 14, 2022	-- April 30, 2022|Orientation, Setting up the machines with essential software, planning a schedule for regular meetings|
+|May 1, 2022 -- May 31, 2022| Including case studies and addressing the structural issues of the guide|
+|June 1, 2022 -- June 30, 2022| Complete the case studies and include additional chapters to the guide. June 15, 2022 -- June 22, 2022 (at 18:00 UTC) is the first monthly evaluation period. The organization administrators will report the project status via monthly evaluations|
+|July 1, 2022 -- July 31, 2022| Complete writing the additional chapters and start the general development workflow. July 15, 2022 -- July 22, 2022 (at 18:00 UTC) is the second monthly evaluation period |
+|August 1, 2022 --  August 31, 2022| Review the additional chapters and complete the general development workflow. August 15, 2022 -- August 22, 2022 (at 18:00 UTC) is the third monthly evaluation period|
+|September 1, 2022 -- September 30, 2022| Review the general development workflow and also review the whole guide to to improve its readability and structure. Identify and improve sections of the guide and the corresponding repository. September 15, 2022 -- September 22, 2022 (at 18:00 UTC) is the fourth monthly evaluation period|
+|October 1, 2022 -- October 31, 2022| Make general improvements to the guide by incorporating the feedback received from the Collaboration Campfires. Add schematic diagram(s) to the guide to help understand the workflow of the R Development process as a whole and also for its intermediary steps. October 14, 2022 -- October 21, 2022 (at 18:00 UTC) is the fifth and final monthly evaluation period|
+|November 1, 2022 -- November 30, 2022| Prepare to present the updated version of the guide to the R Contribution Working Group monthly meeting for the month of November. November 15, 2022 - November 30, 2022 (at 18:00 UTC) organization administrators submit their case study and final project evaluation|
+
 
 ## Project Budget
 
