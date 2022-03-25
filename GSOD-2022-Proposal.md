@@ -63,7 +63,7 @@ The project will benefit from the mentoring and advice of a steering committee w
  - [Carol Willing (@willingc)](https://github.com/willingc): Python core developer; Project Jupyter core developer and Steering Council; Journal of Open Source Education editorial board.
  - [Bettina Grün (@bettinagruen)](https://github.com/bettinagruen): member of the R Foundation, JSS Editor-in-Chief and former editorial board member of the R Journal, can provide feedback on comprehensibility and readability as well as help with copy-editing.
  - [Toby Dylan Hocking @tdhock](https://github.com/tdhock): R Project admin/mentor for Google Summer of Code, R contributor, Assistant Professor at Northern Arizona University. 
- - [Mine Çetinkaya-Rundel](): Duke University, RStudio.
+ - [Mine Çetinkaya-Rundel (@mine-cetinkaya-rundel)](https://github.com/mine-cetinkaya-rundel): Professor at Duke University and Developer Educator at RStudio, maintainer of the OpenIntro project.
  - [Ben Ubah](): GSoD 2021 technical writer, GSoC mentor.
 
 Most of the committee are able to offer their time without requiring a volunteer stipend.
