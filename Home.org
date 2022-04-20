@@ -1,3 +1,5 @@
+ANNOUNCEMENT: The R Project is an accepted organization for GSoD 2022. We have selected the writers for our project. For future years, we encourage people interested to work with us to keep an eye on our GitHub organization and participate during the exploration/application phase.
+
 Welcome to the GSoD 2022 wiki, which will be the central hub of information about the R Project participation in the Google Season of Docs (GSoD) 2022. 
 
 Administrators are Heather Turner <heather.turner@r-project.org>, Matt Bannert <bannert@kof.ethz.ch>.
