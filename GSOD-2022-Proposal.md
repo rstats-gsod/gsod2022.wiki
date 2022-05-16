@@ -58,6 +58,8 @@ The tasks of this project are split into the following categories:
 
 We have two experienced technical writing candidates for this project. We propose to hire one writer to focus on issues related to the general development work flow (e.g. installing from source, testing patches) and one to focus on case studies, translations and structural issues. We plan to hire each writer to work for 180 hours over 6 months and also to hire a project manager to work 4-6hrs/month to direct the work and ensure the pieces fit together.
 
+### Steering committee
+
 The project will benefit from the mentoring and advice of a steering committee with expertise in R contribution, R development and technical writing:
  - [Michael Lawrence](): R core developer.
  - [Thomas Lumley (@tslumley)](https://github.com/tslumley): R core developer.
