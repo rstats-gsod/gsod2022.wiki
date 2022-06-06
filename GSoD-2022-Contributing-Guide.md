@@ -1,6 +1,6 @@
 # Introduction
 
-R is participating in Google Season of Docs (GSoD) 2022 and we're working on “Expanding and Reorganizing the R Development Guide” (https://github.com/rstats-gsod/gsod2022/wiki/GSOD-2022-Proposal).
+R is participating in Google Season of Docs (GSoD) 2022 and we're working on “[Expanding and Reorganizing the R Development Guide(https://github.com/rstats-gsod/gsod2022/wiki/GSOD-2022-Proposal)".
 The existing R Development Guide is here: https://contributor.r-project.org/rdevguide
 Repo: https://github.com/r-devel/rdevguide/ 
 Issues: https://github.com/r-devel/rdevguide/issues 
