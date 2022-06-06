@@ -64,3 +64,14 @@ Below steering-committee members can add their names and how they want to contri
 2. Project Manager: The project manager’s role 	(TBD)
 3. Technical Writers: Roles and expectations 	(TBD)
 4. The rest of the R Community: How you can contribute (TBD)
+
+
+# Issues and Metrics
+
+We want to label issues in a way that they reflect GSoD activity and reasonable categorization.
+
+One of our metrics is **"At least 75% of the open issues on the R Dev Guide GitHub repository are closed or at least become work-in-progress."** So we should tag open issues we plan to work on during GSoD.
+
+In addition to existing issues, we also expect more issues related to GSoD 2022 activity to be raised during the documentation, these should also be labeled  - will help with project tracking and reporting.
+
+At least use the `gsod2022` label and any other label that you consider a reasonable classification to the issue you are raising or working on.
