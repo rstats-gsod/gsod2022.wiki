@@ -1,6 +1,4 @@
-# GSoD 2022 Kick-off
-
-## Part 1: 
+## Minutes from Kick-off Meeting Part 1: 
 
 ### Intros
 
@@ -44,7 +42,7 @@ Action items
 
 ---
 
-## Part 2:
+##  Minutes from Kick-off Meeting Part 2:
 
 ### Intros
 
