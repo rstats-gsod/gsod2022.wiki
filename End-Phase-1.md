@@ -30,7 +30,7 @@
 
 *   git workflow for testing proposed patches
 *   novice friendly install instructions (from source)
-*   Louís feels comfortable with the above, will be introduced to previous work by Saranjeet
+*   Lluís feels comfortable with the above, will be introduced to previous work by Saranjeet
 *   prioritize install from source (windows is out of date, [#29](https://github.com/r-devel/rdevguide/issues/29); macOS, [#62](https://github.com/r-devel/rdevguide/issues/62))
 
 
