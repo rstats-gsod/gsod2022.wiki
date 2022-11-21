@@ -92,7 +92,7 @@ closed:
 [6]
 open in progress: 
 * 22 - not yet on bookdown: HT will follow up
-* 9 - have not documented development lifecycle: split into new issue?
+* 9 - have not documented development lifecycle: can't close without this, but has been partially addressed by update on versioning
 * 29 - should be able to close with Windows instructions by LR
 * 28 - in progress tests chapter: OK if in progress
 * 35 - adding contributors using bot: SK wrap-up and close?
