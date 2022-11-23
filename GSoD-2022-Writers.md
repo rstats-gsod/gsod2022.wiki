@@ -5,3 +5,8 @@ We are pleased to announce we have selected the writers to work on the Google Se
 - [Rachitt Shah](https://github.com/rachittshah), Technical writer 2.
 
 We thank all candidates that expressed an interest in working on this project.
+
+
+***
+
+As Rachitt Shah had to withdraw from the project, the position of Technical writer 2 was taken on by [Lluís Revilla](https://github.com/llrs).
