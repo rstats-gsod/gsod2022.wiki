@@ -12,9 +12,13 @@ Date: 30 November 2022
 
 _What problem were you trying to solve with new or improved documentation?_
 
+In the past, novice contributors to the R project have had to pick up information on the development process from disparate sources, some of which are difficult to find and most of which assume a lot of experience and background knowledge. A first draft of the [R Development Guide](https://contributor.r-project.org/rdevguide/) (or R Dev Guide for short) was written in early 2021 to address this issue. As people began to refer to the guide, they started suggesting new topics that would be useful to cover and other ways to make the guide more useful to the community, such as making it easier to find and improving the organization of topics. By responding to this feedback, we hope to make the guide the go-to resource for new contributors and a useful reference to support outreach activities aimed at broadening the community of contributors.
+
 ## Proposal Abstract
 
 _A brief summary of your original organization proposal. Link to the proposal page on your project site, if possible._
+
+The [proposal for Season of Docs](https://github.com/rstats-gsod/gsod2022/wiki/GSOD-2022-Proposal) was closely linked to issues that had been raised by the community. The main objectives were to add new chapters or sections covering missing topics and make it more helpful to newcomers by adding further examples and improving the organization of material. At the same time, we planned to work on miscellaneous issues, such as creating the guide in alternative formats and improving the infrastructure for contributors to the guide itself.   
 
 ## Project Description
 
@@ -22,13 +26,37 @@ _A brief summary of your original organization proposal. Link to the proposal pa
 
 _How did you come up with your Season of Docs proposal? What process did your organization use to decide on an idea? How did you solicit and incorporate feedback?_
 
+During the Season of Docs Exploration phase, one of the administrators opened a number of [issues on the rstats-gsod22 GitHub repository](https://github.com/rstats-gsod/gsod2022/issues?q=is%3Aissue+is%3Aclosed) with potential project ideas arising from meetings of the [R Contribution Working Group](https://contributor.r-project.org/working-group), the [R Forwards taskforce for underrepesented groups](https://forwards.github.io/), the [R Consortium Working Group on Repositories](https://github.com/RConsortium/r-repositories-wg), and other forums of the R community. Further ideas were proposed by others. The project ideas were openly discussed on the GitHub issues as well as on the R Contributors Slack and in R Contribution Working Group meetings. We prioritised the R Dev Guide proposal as it was in direct support of R itself (vs other parts of the ecosystem such as [The R Journal](https://journal.r-project.org/) or [The Comprehensive R Archive Network](https://cran.r-project.org/)), it was aligned with the current activities of the R Contribution Working Group (who oversee the R Project's involvement in Season of Docs) and was it unlikely to be addressed through other means (e.g., Google Summer of Code, or the work of other working groups or individuals). We also had community members interested to be technical writers for this project.
+
+Once the project ideas was settled, we drafted the [proposal](https://github.com/rstats-gsod/gsod2022/wiki/GSOD-2022-Proposal) in the open on our rstats-gsod22 repository. We solicited feedback from the interested technical writers and people we had invited to be on a Steering Committee. Many people [edited the proposal directly](https://github.com/rstats-gsod/gsod2022/wiki/GSOD-2022-Proposal/_history) or gave feedback to the Season of Docs admins to incorporate.
+
 ### Budget
 
 _Include a short section on your budget. How did you estimate the work? Were there any unexpected expenses? Did you end up spending less than the grant award? Did you allocate funds properly or were some items you budgeted for more/less/unnecessary? Did you have other funds outside of Season of Docs that you were able to use?_
 
+We designed our proposal to require similar effort and personnel to our Season of Docs 2021 project, so that we could use the same budget (we did not consider it necessary to increase the rates this time around). In particular, we budgeted for two technical writers from lower-middle-income countries to work approximately 30 hours/month over 6 months and one project manager from a high-income country to work 4-6 hours/month over 6 months. Members of the steering committee were given the option of a $500 stipend - some asked in advance for a donation to be made in lieu of a stipend, so we could include this in the budget. We did not have any additional funding, so we also needed to budget for payment processing fees.
+
+At this stage, we have spent less than the grant award, as various factors hampered initial progress and the technical writers have not worked as many hours as expected. This means we have not fully achieved the project objectives, so we plan to use the funds to continue work beyond the official timeline.
+
 ### Participants
 
 _Who worked on this project (use usernames if requested by participants)? How did you find and hire your technical writer? How did you find other volunteers or paid participants? What roles did they have? Did anyone drop out? What did you learn about recruiting, communication, and project management?_
+
+The people who worked on this project were: 
+
+- [Nicolas Bennett](https://github.com/nbenn), Project Manager.  
+- [Saranjeet Kaur Bhogal](https://github.com/SaranjeetKaur), Technical Writer 1.  
+- [Lluís Revilla](https://github.com/llrs), Technical Writer 2.
+
+The following people contributed as volunteers on the Steering Committee: [Michael Lawrence (lawremi)](https://github.com/lawremi), [Thomas Lumley (@tslumley)](https://github.com/tslumley), [Carol Willing (@willingc)](https://github.com/willingc), [Bettina Grün (@bettinagruen)](https://github.com/bettinagruen), [Toby Dylan Hocking @tdhock](https://github.com/tdhock), [Mine Çetinkaya-Rundel (@mine-cetinkaya-rundel)](https://github.com/mine-cetinkaya-rundel), [Ben Ubah (@benubah)](https://github.com/benubah), and [Heather Turner (@hturner)](https://github.com/hturner) (also Season of Docs admin).
+
+Initially, we recruited another person as technical writer 2 who had approached us early in the exploration phase and shown enthusiasm for the project idea. We discussed the proposal and he identified areas he would be most interested to work on, which matched well with our needs. He had been a technical writer for Season of Docs the previous year for another open source software project, so we felt confident selecting him for the role. Unfortunately, it did not work out. After our kick-off meeting, we lost communication and it turned out he had been ill. Since it was the start of the project, we were relaxed about a delay. However, we went through a frustrating cycle of finding it difficult to reach him, having the odd catch-up where he returned with renewed enthusiasm and promises of delivering work, but no such work materialising. Eventually we decided to find a replacement, which took some time to sort out.
+
+In the end, both technical writers were from recruited from the R Contribution Working Group. Saranjeet was the author of the first draft of the guide and Lluís had contributed as a volunteer reviewer, so both were very familiar with the project. The project manager was recommended by one of the Season of Docs admins, Matthew Bannert. The Steering Committee were selected on the basis of their roles in the R/open source communities; many had also contributed as volunteer reviewers on the first draft of the guide.
+
+We followed as similar process to recruitment and project management as for Season of Docs 2021. In that case we also had to replace a technical writer part-way through the project. At the time, it felt like a one-off issue, due to family bereavement. However, it seems we must be more prepared to deal with such situations. In both cases, the whole project was derailed for some time, even though the technical writers are assigned different tasks, because the project manager and Season of Docs admins spend the small amount of time they have trying to sort the matter out. Another issue is that we have expected the technical writers to plan their own work given a particular task, but this has lead to late delivery of material to review, meaning the Steering Committee have had little opportunity to influence the work.
+
+In future, we will ask candidates to make a small contribution as part of the recruitment process, so we can evaluate how effectively they work with us, as well as their ability to grasp a topic and document it well. We will also need to set clearer expectations around the regularity of commits and reporting hours worked, so that if our expectations are not met or personal circumstances mean that someone needs to withdraw, we can end our agreement with a fair pro-rata payment.    
 
 ## Timeline
 
