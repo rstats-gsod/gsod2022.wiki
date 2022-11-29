@@ -135,7 +135,36 @@ open no progress:
 [6]
 -->
 3. Monthly visitor counts for existing chapters increase by at least 10%.
+
+    The following table shows the visitor counts for the month prior to Season of Docs (April 14 - May 15) and the final month of Season of Docs (October 14 - November 15):
+
+    |Chapter Topic                | Apr-May| Oct-Nov| % increase|
+    |:----------------------------|-------:|-------:|----------:|
+    |R Installation               |      38|      56|         47|
+    |Bug Tracking                 |      23|      39|         70|
+    |Finding the Source Code      |      15|      31|        107|
+    |Developer Tools              |      11|      10|         -9|
+    |R Core Developers            |       9|       5|        -44|
+    |Reviewing Bugs               |       8|      10|         25|
+    |Lifecycle of a Patch         |       7|       7|          0|
+    |Where to Get Help            |       7|       5|        -29|
+    |Testing Pre-release Versions |       7|       4|        -43|
+    |Documenting R                |       7|      22|        214|
+    |News and Announcements       |       3|       4|         33|
+    
+    Visitor counts for some chapters are quite low (<15 per month); for these chapters it is not meaningful to consider percentage changes corresponding to less than 5 people. Only one such chapter, on documenting R, showed a meaningful increase of over 200%. For the more commonly visited chapters, visitor counts increased by at least 47%, comfortably meeting our target.
+
 4. Monthly visitor counts for new chapters are commensurate with existing chapters at a similar technical level.
+
+   By the final month of Season of Docs (October 14 - November 15), two new chapters had been added, a new introduction chapter and a chapter on message translations. Their visitor counts are shown below:
+
+    |Chapter Topic          | Oct-Nov|
+    |:----------------------|-------:|
+    |Introduction           |      37|
+    |Translating R Messages |       4|
+   
+    Visitor counts for the introduction are similar to those for the bug tracking chapter, both of which are suitable starting points for new contributors. Visitor counts for the translation chapter are similar to the counts for specialised/advanced topics such as Testing Pre-release Versions or Lifecycle of a Patch. This is appropriate for the current content, which focuses on how message translations work, rather than how to contribute message translations.
+
 5. The upgraded version of the R Dev Guide is listed on the home page of bookdown.org.
 6. At least two community members that are not directly involved in the project contribute corrections/updates to the documentation, by submitting issues, making a pull request or making a commit to the git repository.
 
