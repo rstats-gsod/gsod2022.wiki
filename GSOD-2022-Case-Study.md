@@ -130,18 +130,19 @@ The metrics we proposed and the current status is outlined below:
     * Reviewing the R Dev Guide to improve its readability and structure. As the new chapters and sections were added late in the project, work is still required to improve its overall structure.
 2. At least 75% of the open issues on the R Dev Guide GitHub repository are closed or at least become work-in-progress. 
  
-    _Of the 17 issues open at the start of GSoD 2022, 7 issues have been closed and 6 issues are in progress (76% overall)_
+    _Of the 17 issues open at the start of GSoD 2022, 7 issues have been closed and 6 issues are in progress (82% overall)_
 
     |Status               | Issues | Count |
     |:--------------------|:-------|------:|
-    | Closed              | [#1](https://github.com/r-devel/rdevguide/issues/1), [#20](https://github.com/r-devel/rdevguide/issues/20), [#29](https://github.com/r-devel/rdevguide/issues/29), [#32](https://github.com/r-devel/rdevguide/issues/32), [#33](https://github.com/r-devel/rdevguide/issues/33), [#34](https://github.com/r-devel/rdevguide/issues/34), [#67](https://github.com/r-devel/rdevguide/issues/67) |      7 |
+    | Closed              | [#1](https://github.com/r-devel/rdevguide/issues/1), [#20](https://github.com/r-devel/rdevguide/issues/20), [#29](https://github.com/r-devel/rdevguide/issues/29), [#30](https://github.com/r-devel/rdevguide/issues/30), [#32](https://github.com/r-devel/rdevguide/issues/32), [#33](https://github.com/r-devel/rdevguide/issues/33), [#34](https://github.com/r-devel/rdevguide/issues/34), [#67](https://github.com/r-devel/rdevguide/issues/67) |      8 |
     | In progress         | [#22](https://github.com/r-devel/rdevguide/issues/22), [#23](https://github.com/r-devel/rdevguide/issues/23), [#9](https://github.com/r-devel/rdevguide/issues/9), [#28](https://github.com/r-devel/rdevguide/issues/28), [#35](https://github.com/r-devel/rdevguide/issues/35), [#64](https://github.com/r-devel/rdevguide/issues/64)|     6 |
-    | Open no progress    | [#2](https://github.com/r-devel/rdevguide/issues/2), [#25](https://github.com/r-devel/rdevguide/issues/25), [#30](https://github.com/r-devel/rdevguide/issues/30), [#62](https://github.com/r-devel/rdevguide/issues/62) | 4|
+    | Open no progress    | [#2](https://github.com/r-devel/rdevguide/issues/2), [#25](https://github.com/r-devel/rdevguide/issues/25), [#62](https://github.com/r-devel/rdevguide/issues/62) | 3|
 <!--
 closed: 
 * 1 - superseded by other plans
 * 20 - added contributors table
 * 29 - add instructions on installing with Windows
+* 30 - update links to developer blog: fix existing links and split link to particular blog post into new issue
 * 32 - add/revise introduction to guide
 * 33 - add instructions on installing R-devel from source
 * 34 - add translations chapter
@@ -159,7 +160,6 @@ open no progress:
 * 2 - installation instructions need review/testing by wider group - TODO later
 * 25 - need to review wiki links, add TL;DR summaries: review wiki links and split TL;DR summaries into new issue
 * 62 - add macOS build instructions - TODO later
-* 30 - update links to developer blog: fix existing links and split link to particular blog post into new issue
 [4]
 -->
 3. Monthly visitor counts for existing chapters increase by at least 10%.
