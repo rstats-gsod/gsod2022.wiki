@@ -130,7 +130,7 @@ The metrics we proposed and the current status is outlined below:
     * Reviewing the R Dev Guide to improve its readability and structure. As the new chapters and sections were added late in the project, work is still required to improve its overall structure.
 2. At least 75% of the open issues on the R Dev Guide GitHub repository are closed or at least become work-in-progress. 
  
-    _Of the 17 issues open at the start of GSoD 2022, 7 issues have been closed and 6 issues are in progress (82% overall)_
+    _Of the 17 issues open at the start of GSoD 2022, 8 issues have been closed and 6 issues are in progress (82% overall)_
 
     |Status               | Issues | Count |
     |:--------------------|:-------|------:|
