@@ -81,7 +81,7 @@ We had to adjust our plans as we went along due to the issues discussed in the [
 | Phase 3 | Complete chapters on tests and translations; add examples | Complete section on GitHub workflow | 31 January |
 | Phase 4 |  |  Add instructions on installing from source on macOS | February/March |
 
-Saranjeet can continue work in December and January, so will be able to work on meeting other key deliverables originally allocated to her. 
+Saranjeet can continue to work in December and January, so she will be able to work on meeting other key deliverables originally allocated to her. 
 Lluís is not available to work after the end of November, so we may redirect some funding to another writer to document installing R from source on macOS. Since we do not yet have a suitable writer in place, it is unclear when this part will be completed.
 
 ## Results
