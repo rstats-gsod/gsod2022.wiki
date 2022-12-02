@@ -34,12 +34,20 @@ Saranjeet still has ~60 hours left to work, which she plans to do in December/Ja
     - Linked to some git cheatsheets
 * Did not make progress on installation instructions for macOS as does not have direct access to a Mac and it is complicated by the different architectures etc.
 
-Discussion
+### Discussion
 
-* Could use `make check-all` vs `make check-devel` and `make check recommended` - this is convenient but will take a long time to run, so perhaps not best to recommend.
-* Are there more resources we can point to, to avoid duplicating documentation on how to create a PR etc? Maybe Happy Git with R.
+Installing R
+
 * Can we avoid explicitly listing dependencies for Ubuntu and Fedora? Are they installed anyway when you install e.g. `r-base-dev`? At least give the command used to obtain the list rather than copying the output into the guide as this may be hard to maintain (and is also quite verbose!)
+* Could use `make check-all` vs `make check-devel` and `make check recommended` - this is convenient but will take a long time to run, so perhaps not best to recommend.
 * At the R Contribution Working Group, we discussed creating a Linux container that could be used on Windows/macOS to build R, as an alternative to building R natively. While this is interesting to pursue, there can still be a need for contributors to be able to build on different systems, for platform-specific bug-fixing/development. So it would still be nice to have macOS instructions.
+
+SVN/Git Workflow
+
+* Before making edits locally, should check that the checks pass, at least run `make check-devel` (or whatever checks you plan to run after making changes).
+* Are there more resources we can point to, to avoid duplicating documentation on how to create a PR etc? Maybe Happy Git with R.
+
+
 
 Lluís has to stop work at the end of November, so will do his best to tidy things up by then, but there may be a few things to resolve.
 
