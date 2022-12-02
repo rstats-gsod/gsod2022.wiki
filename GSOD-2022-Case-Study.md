@@ -206,7 +206,7 @@ open no progress:
 6. At least two community members that are not directly involved in the project contribute corrections/updates to the documentation, by submitting issues, making a pull request or making a commit to the git repository.
 
     - [Michael Chirico](https://github.com/MichaelChirico) made a [pull request with a first draft of the new translations chapter](https://github.com/r-devel/rdevguide/pull/63), then worked collaboratively with the project team to revise it for merging in.
-    - [John Haynes](https://github.com/HayesJohnD) contributed via pull requests to [add a missing link](https://github.com/r-devel/rdevguide/pull/61) and [improve the wording](https://github.com/r-devel/rdevguide/pull/59) 
+    - [John Haynes](https://github.com/HayesJohnD) contributed via pull requests to [add a missing link](https://github.com/r-devel/rdevguide/pull/61) and [improve the wording](https://github.com/r-devel/rdevguide/pull/59). 
     
     In addition, the wider community contributed to the new content on installing R from source on Linux. [Henrik Bengtsson](https://github.com/HenrikBengtsson) suggesting adding specific instructions for Fedora-based distributions in the [discussion on PR 65](https://github.com/r-devel/rdevguide/pull/65#discussion_r994927976), while [Martin Maechler](https://github.com/mmaechler) and [
 Iñaki Ucar](https://github.com/Enchufa2) helped work these instructions out in the [discussion on PR 105](https://github.com/r-devel/rdevguide/pull/105).
