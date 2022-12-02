@@ -60,7 +60,7 @@ Communicating with a Steering Committee spread around the globe also presented c
 
 ## Timeline
 
-_Give a short overview of the timeline of your project (indicate estimated end date or intermediate milestones if project is ongoing).Did the original timeline need adjustment?_
+_Give a short overview of the timeline of your project (indicate estimated end date or intermediate milestones if project is ongoing). Did the original timeline need adjustment?_
 
 At the beginning of the project, we agreed how to divide the planned tasks between the two technical writers. We originally planned for the tasks to be completed in two phases and to have meetings with the Steering Committee at the start, middle and end of each phase.
 
