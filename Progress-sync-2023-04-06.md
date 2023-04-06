@@ -1,4 +1,4 @@
-# Update from Saranjeet
+## Update from Saranjeet
 
 * Merged documentation on contributors bot
     - Will add note to official documentation.
@@ -9,7 +9,7 @@
 has added.
         - No need to worry about [#127](https://github.com/rstats-gsod/gsod2022/wiki/Progress-sync-2023-03-24).
 
-# General plan
+## General plan
 
 * High-level: https://github.com/rstats-gsod/gsod2022/wiki/GSOD-2022-Case-Study#timeline
 
@@ -19,7 +19,7 @@ has added.
 
 * Update on time every month.
 
-# Next plans
+## Next plans
 
 * Contributing to this repo
     - Separate out section [How to contribute to this guide itself?](https://contributor.r-project.org/rdevguide/introduction.html#how-to-contribute-to-this-guide) from introduction, refer to new section in introduction.
