@@ -4,6 +4,8 @@
 
      - contributor code of conduct with gagglemail address
 
+* Issue on R manuals separate section
+
 * Merged open PRs
 
 ## Queries
